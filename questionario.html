@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Questionário - Abrigo Terra Viva</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="logo">🐾 Abrigo Terra Viva 🐾</div>
+    </header>
+    
+    <nav>
+        <ul class="menu">
+            <li><a href="index.html">🏠 Início</a></li>
+            <li><a href="caes.html">🐶 Cães</a></li>
+            <li><a href="gatos.html">🐱 Gatos</a></li>
+            <li><a href="processo.html">📋 Processo</a></li>
+            <li><a href="blog.html">📖 Blog</a></li>
+            <li><a href="ajudar.html">❤️ Ajudar</a></li>
+            <li><a href="questionario.html">❓ Questionário</a></li>
+            <li><a href="contato.html">📞 Contato</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1>❓ Questionário de Adoção/Ajuda</h1>
+        <p style="text-align: center; font-size: 1.2rem; margin-bottom: 2rem; color: #6B4423;">
+            Preencha para nos ajudar a conhecer melhor seu perfil!
+        </p>
+        
+        <form>
+            <h3 style="color: #8B4513; margin-bottom: 1rem;">Dados Pessoais</h3>
+            <input type="text" placeholder="Nome completo" required>
+            <input type="email" placeholder="E-mail" required>
+            <input type="tel" placeholder="Telefone/WhatsApp" required>
+            
+            <h3 style="color: #8B4513; margin: 2rem 0 1rem;">Sobre sua Família</h3>
+            <select required>
+                <option value="">Quantas pessoas moram na casa?</option>
+                <option value="1">1 pessoa</option>
+                <option value="2-3">2-3 pessoas</option>
+                <option value="4+">4 ou mais pessoas</option>
+            </select>
+            
+            <select required>
+                <option value="">Há crianças em casa?</option>
+                <option value="nao">Não</option>
+                <option value="sim">Sim, de 0-5 anos</option>
+                <option value="sim-maior">Sim, acima de 6 anos</option>
+            </select>
+            
+            <h3 style="color: #8B4513; margin: 2rem 0 1rem;">Seu Espaço</h3>
+            <select required>
+                <option value="">Tipo de moradia</option>
+                <option value="casa">Casa com quintal</option>
+                <option value="apartamento">Apartamento grande</option>
+                <option value="apartamento-pequeno">Apartamento pequeno</option>
+            </select>
+            
+            <label style="display: block; margin: 1rem 0;">
+                <input type="checkbox" required> Tenho condições de custear vacinas, vermífugos e alimentação mensal
+            </label>
+            
+            <h3 style="color: #8B4513; margin: 2rem 0 1rem;">Experiência Anterior</h3>
+            <textarea rows="4" placeholder="Já teve pets? Como foi a experiência? Por que não tem mais?"></textarea>
+            
+            <h3 style="color: #8B4513; margin: 2rem 0 1rem;">Interesse</h3>
+            <select required>
+                <option value="">Tipo de pet desejado</option>
+                <option value="cao">Cão (qualquer tamanho)</option>
+                <option value="cao-pequeno">Cão pequeno</option>
+                <option value="cao-grande">Cão grande</option>
+                <option value="gato">Gato</option>
+                <option value="ambos">Ambos</option>
+            </select>
+            
+            <input type="text" placeholder="Nome do pet que você gostou (opcional)">
+            
+            <button type="submit">Enviar Questionário</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Abrigo Terra Viva. Todos os direitos reservados. | 🐾 Dando amor, um pet por vez 🐾</p>
+    </footer>
+</body>
+</html>
